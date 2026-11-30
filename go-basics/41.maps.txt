@@ -1,0 +1,34 @@
+maps - map is a data structure taht provides you with an unordered collection of key-value pairs
+implemented by hash tables and called dictionaries in PYTHON.   
+
+- strength of a map --> is it's ability to retrive data quickly based on the key.
+  so a key works like an index that points to the value you associate with that key
+
+- Go maps are implemented by hash tables and tehy have efficient get, add, delete operations
+
+Declaring and Initializing map
+------------------------------
+var <map_name> map[key_data_type]<value_data_type>
+ex ---> var grades map["Hindi"]40 
+        var my_map map[string]int    // this syntax can create a nil map. The zero value of map is nil
+        
+ // nil map does not contain any key. If we try to add key-value pair in nil map, the compiler will throw us a runtime error
+
+
+ <map_name> := map[<key_data_type>]<value_data_type>{<key_value_pairs>}
+ codes:= map[string]string{"en": "English", "fr" : "French"}
+
+Declaring and Initializing map usign make() function
+-----------------------------------------------------
+ <map_name> := make(map[<key_data_type>]<value_data_type>{<key_value_pairs>}<initial_capacity>)   //here initial_capacity is optional argument
+
+ Getting a key 
+ -----------------
+
+ when we talk about getting a key in maps, mean getting the value associated with the key
+ so when we index a map in go we get the two return values 
+    value, found := map_name[key]       // first is the value, second value is optional, which is boolean that indicates if the key exists.
+
+The first value will be the default zero value.
+
+

@@ -1,0 +1,41 @@
+functions (Methods)
+
+- Functions are self contained units of code which carry out a certain jobs.
+- Help us divide a program into small, managable, repetable and organized chunks of code rather than a big pile.
+  - functions just take an input and returns an output.
+
+why we use the functions
+- Reusability -> of the code. define once, use later
+- Abstraction -> used to hide inner implementation
+
+- Functions in go give information to both the compiler and the porgrammer about 
+  what the function will accept as input and what to accept as an output.
+
+syntax
+  func <function>(<input parameters>) <return type> {
+    //body of the function
+  }
+
+Define a function
+
+  example :-
+    func addNUmbers(a int, b int) int {
+        sum := a + b
+        return sum
+    }
+
+Functions is also known as METHODS in Golang
+
+when a return statement is reached in a function, the program returns to the code that
+invoked or called that function. 
+The function can return teh value or not return anything
+
+Call a function
+
+ <fucntion_name>(<argument(s)>)
+ addNumbers(a, b)
+ sumOfNUmbers := addNumbers(2,3)
+
+Parameters vs Arguments
+function Parameters are the names listed inthe function's definition
+function Arguments are the real values passed into the functions

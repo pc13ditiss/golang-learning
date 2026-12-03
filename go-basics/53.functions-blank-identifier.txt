@@ -1,0 +1,55 @@
+Yes! In Go, `_` is called the **blank identifier**. It is used to **ignore a value we don't need**.
+
+### **Your example**
+
+```
+numbers := []int{10, 20, 30}
+
+for _, num := range numbers {
+    fmt.Println(num)
+}
+```
+
+When using `range`, Go provides two values:
+
+1. **Index** → Position of the element.
+2. **Value** → Actual element.
+
+| Index (`_`) | Value (`num`) |
+| ----------- | ------------- |
+| 0           | 10            |
+| 1           | 20            |
+| 2           | 30            |
+
+Here:
+
+- `_` → Ignores the index because we don't need it.
+- `num` → Stores the actual value, which we print.
+
+### **What if we need both?**
+
+```
+for index, num := range numbers {
+    fmt.Println(index, num)
+}
+```
+
+Output:
+
+```
+0 10
+1 20
+2 30
+```
+
+**Remember:** `_` means *"Go, I'm intentionally ignoring this value."*
+
+Also, in this particular example, you can simply write:
+
+```
+for _, num := range numbers { } // Valid
+for _, num = range numbers { }  // Requires num declared earlier
+for num := range numbers { }    // num is the index, not the value
+```
+
+So `_` is useful whenever a function or operation returns values you don't need.

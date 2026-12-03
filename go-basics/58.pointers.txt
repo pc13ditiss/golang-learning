@@ -1,0 +1,47 @@
+Pointers
+
+memory allocation is done while the program is runing.
+the variables migh get a different addres while teh program is running.
+
+--> so pointer is a variable that holds a memory address of other variable 
+
+why pointers are considered as special variables
+ - they hold memory address 
+ - they also point where the memory is located, provide ways or even change the value located at that memory location.
+
+
+In Go, Address (&) and Dereference (*) operators are used with pointers.
+
+1. Address operator (&)
+Used to get the memory address of a variable.
+
+x := 10
+p := &x
+
+fmt.Println(p) // Memory address, e.g. 0xc0000120
+
+Here, p stores the memory address of x, not its value.
+
+2. Dereference operator (*)
+Used to access or modify the value stored at a memory address.
+
+x := 10
+p := &x
+
+fmt.Println(*p) // 10
+
+*p = 20
+fmt.Println(x)  // 20
+
+
+Operator                	Meaning                                	Example
+&	                     Give me the address                     	p := &x
+*	                     Give me the value at that address	       fmt.Println(*p)
+
+
+*p = 30	Modify the original value	x becomes 30
+
+Easy way to remember:
+
+- &x → Where is x stored?
+- *p → What value is stored at the address in p?
